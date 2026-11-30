@@ -1,6 +1,6 @@
 "use strict";
 
-// Page behavior: theme toggle, mobile menu, tabs, the server-validation
+// Page behavior: theme toggle, mobile menu, GitHub star count, tabs, the server-validation
 // simulator, the owner console theme preview and the analytics consent
 // dialog. Every section renders readable content without this file.
 (function () {
@@ -8,7 +8,7 @@
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function icon(name) {
-    return '<svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-' + name + '"></use></svg>';
+    return '<svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=01866297bc#i-' + name + '"></use></svg>';
   }
 
   // Theme toggle: flips between dark and light and remembers the choice.
@@ -34,6 +34,46 @@
     menu.addEventListener("click", function (event) {
       if (event.target.closest("a")) { menu.hidden = true; menuButton.setAttribute("aria-expanded", "false"); }
     });
+  }
+
+  // GitHub star count: every [data-star-count] badge (desktop nav, mobile menu) shows the
+  // server repo's stargazers, cached in localStorage for six hours. On any failure the
+  // badges stay hidden and the links work as before.
+  var STAR_REPO = "sbox-cool/sbox-network-storage-server";
+  var STAR_CACHE_KEY = "sboxns-github-stars";
+  var STAR_TTL_MS = 6 * 60 * 60 * 1000;
+  var starBadges = document.querySelectorAll("[data-star-count]");
+  function showStars(count) {
+    var text = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(count);
+    starBadges.forEach(function (badge) {
+      badge.querySelector("[data-star-value]").textContent = text;
+      badge.hidden = false;
+    });
+  }
+  function cachedStars() {
+    try {
+      var record = JSON.parse(localStorage.getItem(STAR_CACHE_KEY));
+      if (record && typeof record.count === "number" && Date.now() - record.at < STAR_TTL_MS) return record.count;
+    } catch (e) { /* unreadable cache: fetch again */ }
+    return null;
+  }
+  if (starBadges.length) {
+    var cachedCount = cachedStars();
+    if (cachedCount !== null) {
+      showStars(cachedCount);
+    } else {
+      fetch("https://api.github.com/repos/" + STAR_REPO)
+        .then(function (response) {
+          if (!response.ok) throw new Error("GitHub " + response.status);
+          return response.json();
+        })
+        .then(function (repo) {
+          if (typeof repo.stargazers_count !== "number") return;
+          try { localStorage.setItem(STAR_CACHE_KEY, JSON.stringify({ count: repo.stargazers_count, at: Date.now() })); } catch (e) { /* not cached */ }
+          showStars(repo.stargazers_count);
+        })
+        .catch(function () { /* rate limited or offline: no count */ });
+    }
   }
 
   // GitHub repo picker: the nav icon toggles a dropdown with the server
@@ -561,7 +601,7 @@
       badge.setAttribute("class", "i i-ext");
       badge.setAttribute("aria-hidden", "true");
       var use = document.createElementNS("http://www.w3.org/2000/svg", "use");
-      use.setAttribute("href", "/images/icons.svg?v=d0eeac5061#i-ext");
+      use.setAttribute("href", "/images/icons.svg?v=01866297bc#i-ext");
       badge.appendChild(use);
       anchor.appendChild(badge);
       anchor.addEventListener("click", function (event) {
