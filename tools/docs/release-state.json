@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-11T09:22:15.022Z",
+  "updatedAt": "2026-11-30T15:32:07.602Z",
   "validationRequest": {
     "serverRef": "v0.5.14",
     "serverCommit": "1a990276fc373a296e8af3bd9b98fdda9a43e2e1",
@@ -11,13 +11,13 @@
     "repo": "sbox-cool/sbox-network-storage",
     "branch": "main",
     "head": {
-      "commit": "085ca2916500aba5715293de9161e17c365cf56d",
-      "committedAt": "2026-11-03T05:35:37Z",
-      "observedAt": "2026-11-03T09:49:20.961Z"
+      "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+      "committedAt": "2026-11-30T09:26:41Z",
+      "observedAt": "2026-11-30T15:32:07.602Z"
     },
     "candidate": {
-      "id": "source-085ca29",
-      "commit": "085ca2916500aba5715293de9161e17c365cf56d"
+      "id": "source-aa4d2ab",
+      "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e"
     }
   },
   "server": {
@@ -215,6 +215,12 @@
     {
       "library": "source-085ca29",
       "commit": "085ca2916500aba5715293de9161e17c365cf56d",
+      "status": "unmapped",
+      "revision": null
+    },
+    {
+      "library": "source-aa4d2ab",
+      "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
       "status": "pending",
       "revision": null
     }

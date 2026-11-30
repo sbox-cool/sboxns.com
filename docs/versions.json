@@ -270,6 +270,28 @@
     },
     {
       "server": {
+        "id": "next-8e7623d",
+        "label": "Next release (unreleased, 8e7623d)",
+        "ref": "8e7623dda7e37159dc1757b76ad110fad5dd6f11",
+        "commit": "8e7623dda7e37159dc1757b76ad110fad5dd6f11",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/next-8e7623d/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.4",
         "label": "0.5.4",
         "ref": "v0.5.4",
@@ -531,6 +553,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.4/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.4",
+        "label": "0.5.4",
+        "ref": "v0.5.4",
+        "commit": "d35738b514db9691aeab2b888133f7bb80bbaa0a",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.4/source-aa4d2ab"
     },
     {
       "server": {
@@ -798,6 +842,28 @@
     },
     {
       "server": {
+        "id": "0.5.3",
+        "label": "0.5.3",
+        "ref": "v0.5.3",
+        "commit": "6bf5b2a0f5a2eb0c34244cb574780a6ab30d4b36",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.3/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.2",
         "label": "0.5.2",
         "ref": "v0.5.2",
@@ -1059,6 +1125,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.2/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.2",
+        "label": "0.5.2",
+        "ref": "v0.5.2",
+        "commit": "ee60d4f401034724ee45934d8e6a1acc498e0fc6",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.2/source-aa4d2ab"
     },
     {
       "server": {
@@ -1326,6 +1414,28 @@
     },
     {
       "server": {
+        "id": "0.5.1",
+        "label": "0.5.1",
+        "ref": "v0.5.1",
+        "commit": "1b949e42f1ba2a2be7a0999bfad0ffeea873b540",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.1/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.0",
         "label": "0.5.0",
         "ref": "v0.5.0",
@@ -1587,6 +1697,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.0/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.0",
+        "label": "0.5.0",
+        "ref": "v0.5.0",
+        "commit": "af11ab6f76f3cb7ba620f06f4e564d6d8481695e",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.0/source-aa4d2ab"
     },
     {
       "server": {
@@ -1854,6 +1986,28 @@
     },
     {
       "server": {
+        "id": "0.4.0",
+        "label": "0.4.0",
+        "ref": "v0.4.0",
+        "commit": "705f8cc95f69ac18d7c4569f561ac576136c688f",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.4.0/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.3.0",
         "label": "0.3.0",
         "ref": "v0.3.0",
@@ -2115,6 +2269,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.3.0/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.3.0",
+        "label": "0.3.0",
+        "ref": "v0.3.0",
+        "commit": "52397881b1c9f50ab651efc87a4ba94e4e2f9a62",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.3.0/source-aa4d2ab"
     },
     {
       "server": {
@@ -2382,6 +2558,28 @@
     },
     {
       "server": {
+        "id": "0.2.0",
+        "label": "0.2.0",
+        "ref": "v0.2.0",
+        "commit": "60c23c8260e6e84abf2364b575f4b29deb534a1d",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.2.0/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.1.0",
         "label": "0.1.0",
         "ref": "v0.1.0",
@@ -2643,6 +2841,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.1.0/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.1.0",
+        "label": "0.1.0",
+        "ref": "v0.1.0",
+        "commit": "5aeb8e2268316ece4ca3ce36110d4e8bce599632",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.1.0/source-aa4d2ab"
     },
     {
       "server": {
@@ -2910,6 +3130,28 @@
     },
     {
       "server": {
+        "id": "0.5.5",
+        "label": "0.5.5",
+        "ref": "v0.5.5",
+        "commit": "3fe5c5971308791a04b7d96ffe86d758cf1ba784",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.5/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.6",
         "label": "0.5.6",
         "ref": "v0.5.6",
@@ -3171,6 +3413,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.6/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.6",
+        "label": "0.5.6",
+        "ref": "v0.5.6",
+        "commit": "ba18db0529a36c950165b36089504b3e6ae88632",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.6/source-aa4d2ab"
     },
     {
       "server": {
@@ -3438,6 +3702,28 @@
     },
     {
       "server": {
+        "id": "0.5.7",
+        "label": "0.5.7",
+        "ref": "v0.5.7",
+        "commit": "01994503800aafec43bab1b74e392961eb1ec3c8",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.7/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.8",
         "label": "0.5.8",
         "ref": "v0.5.8",
@@ -3699,6 +3985,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.8/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.8",
+        "label": "0.5.8",
+        "ref": "v0.5.8",
+        "commit": "c1c34c29d8b008458aa8948707e8d4c552aa1e11",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.8/source-aa4d2ab"
     },
     {
       "server": {
@@ -3966,6 +4274,28 @@
     },
     {
       "server": {
+        "id": "0.5.9",
+        "label": "0.5.9",
+        "ref": "v0.5.9",
+        "commit": "a4b3f22daf9d5434b3f080e8f4f691c745be41bb",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.9/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.10",
         "label": "0.5.10",
         "ref": "v0.5.10",
@@ -4227,6 +4557,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.10/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.10",
+        "label": "0.5.10",
+        "ref": "v0.5.10",
+        "commit": "ed27d855a42fdfb7d58dd5fa42839a83af952975",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.10/source-aa4d2ab"
     },
     {
       "server": {
@@ -4494,6 +4846,28 @@
     },
     {
       "server": {
+        "id": "0.5.11",
+        "label": "0.5.11",
+        "ref": "v0.5.11",
+        "commit": "4144a0e2a770beda06ee1e6d44352a673e9eb9ad",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.11/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.12",
         "label": "0.5.12",
         "ref": "v0.5.12",
@@ -4755,6 +5129,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.12/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.12",
+        "label": "0.5.12",
+        "ref": "v0.5.12",
+        "commit": "0a5b84e99601c53b582a35dc5be9d1f4bcdb01e9",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.12/source-aa4d2ab"
     },
     {
       "server": {
@@ -5022,6 +5418,28 @@
     },
     {
       "server": {
+        "id": "0.5.13",
+        "label": "0.5.13",
+        "ref": "v0.5.13",
+        "commit": "5f13c2f270d119b1c58bcf254b4029739f2d2366",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.13/source-aa4d2ab"
+    },
+    {
+      "server": {
         "id": "0.5.14",
         "label": "0.5.14",
         "ref": "v0.5.14",
@@ -5283,6 +5701,28 @@
         "repo": "sbox-cool/sbox-network-storage"
       },
       "basePath": "/docs/versions/0.5.14/source-085ca29"
+    },
+    {
+      "server": {
+        "id": "0.5.14",
+        "label": "0.5.14",
+        "ref": "v0.5.14",
+        "commit": "1a990276fc373a296e8af3bd9b98fdda9a43e2e1",
+        "repo": "sbox-cool/sbox-network-storage-server"
+      },
+      "library": {
+        "id": "source-aa4d2ab",
+        "label": "main source (aa4d2ab)",
+        "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+        "publication": {
+          "status": "unverified",
+          "revision": null,
+          "evidence": null
+        },
+        "repo": "sbox-cool/sbox-network-storage"
+      },
+      "basePath": "/docs/versions/0.5.14/source-aa4d2ab"
     }
   ]
 }

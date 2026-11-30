@@ -1,0 +1,12 @@
+{
+  "server": {
+    "repo": "sbox-cool/sbox-network-storage-server",
+    "ref": "v0.5.14",
+    "commit": "1a990276fc373a296e8af3bd9b98fdda9a43e2e1"
+  },
+  "library": {
+    "repo": "sbox-cool/sbox-network-storage",
+    "ref": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e",
+    "commit": "aa4d2ab8b37a8010cff56266db70bd26e01d2b1e"
+  }
+}
