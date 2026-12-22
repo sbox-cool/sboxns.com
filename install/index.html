@@ -78,15 +78,15 @@
   <span class="spacer"></span>
   <div class="nav-actions">
     <button type="button" class="icon-btn theme-toggle" aria-label="Switch between dark and light theme" title="Theme"><span class="moon"><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-moon"></use></svg></span><span class="sun"><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-sun"></use></svg></span></button>
-    <a class="btn sm star-btn" href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener" aria-label="Star on GitHub" title="Star on GitHub"><svg class="i" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z"/></svg></a><a class="btn sm" href="https://demo.sboxns.com" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-play"></use></svg>Live demo</a>
+    <a class="btn sm star-btn" href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener" aria-label="Star on GitHub" title="Star on GitHub"><svg class="i" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z"/></svg></a><a class="btn sm primary" href="/install/">Get started</a>
     <button type="button" class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span class="bars"><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-menu"></use></svg></span><span class="x"><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-x"></use></svg></span></button>
   </div>
 </div></header>
-<nav class="mobile-menu" id="mobile-menu" aria-label="Main" hidden><a href="/#how">How it works</a><a href="/#use-cases">Use cases</a><a href="/install/">Install</a><a href="/docs/">Docs</a><a href="/contact/">Contact</a><a href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener">Star on GitHub</a><a href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener">Server source</a><a href="https://github.com/sbox-cool/sbox-network-storage" target="_blank" rel="noopener">Frontend library source</a><a href="/discord-invite/">Network Storage Discord</a><a href="https://sbox.cool/discord" target="_blank" rel="noopener">s&amp;box Cool Discord</a><a href="https://demo.sboxns.com" target="_blank" rel="noopener">Live demo</a></nav>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Main" hidden><a href="/#how">How it works</a><a href="/#use-cases">Use cases</a><a href="/install/">Install</a><a href="/docs/">Docs</a><a href="/contact/">Contact</a><a href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener">Star on GitHub</a><a href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener">Server source</a><a href="https://github.com/sbox-cool/sbox-network-storage" target="_blank" rel="noopener">Frontend library source</a><a href="/discord-invite/">Network Storage Discord</a><a href="https://sbox.cool/discord" target="_blank" rel="noopener">s&amp;box Cool Discord</a></nav>
 <!-- shared:header:end -->
 <main id="main" class="wrap doc">
 <nav class="doc-nav" aria-label="On this page">
-  <a href="#step-install"><b>1</b>Install</a><a href="#step-credentials"><b>2</b>Credentials</a><a href="#step-dashboard"><b>3</b>Dashboard</a><a href="#step-editor"><b>4</b>Editor</a>
+  <a href="#step-install"><b>1</b>Install</a><a href="#step-credentials"><b>2</b>Credentials</a><a href="#step-dashboard"><b>3</b>Dashboard</a><a href="#step-library"><b>4</b>Library</a><a href="#step-editor"><b>5</b>Editor</a>
   <hr><a class="x" href="#names">Free HTTPS names</a><a class="x" href="#own-domain">Your own domain</a><a class="x" href="#boundaries">Data boundaries</a>
 </nav>
 <div>
@@ -120,9 +120,20 @@
     <p>There is no <code>/admin/login</code> route.</p>
   </section>
 
+  <section class="card step" id="step-library" aria-labelledby="h-library">
+    <div class="step-h"><span class="n">4</span><h2 id="h-library">Add the library to your game</h2></div>
+    <p>s&amp;box 26.12 removed Library Manager and no longer loads a project's <code>Libraries/</code> folder. Network Storage is now part of your project's own source.</p>
+    <ol class="plain-steps">
+      <li>Download <code>network-storage-&lt;version&gt;.zip</code> from the <a href="https://github.com/sbox-cool/sbox-network-storage/releases/latest" target="_blank" rel="noopener">latest library release</a>.</li>
+      <li>Extract it into your project folder, next to the <code>.sbproj</code>. It adds <code>Code/NetworkStorage/</code> and <code>Editor/NetworkStorage/</code>.</li>
+      <li>Restart the s&amp;box editor.</li>
+    </ol>
+    <details class="more-info"><summary><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-refresh"></use></svg>Updating, or moving from Library Manager<span class="chev"><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-chev"></use></svg></span></summary><div class="prose"><p>To update, run <strong>Editor &gt; Network Storage &gt; Check for Updates</strong> and restart the editor.</p><p>Moving from Library Manager: install as above, then delete <code>Libraries/sboxcool.network-storage</code>. Your keys, endpoints and collections in <code>Editor/Network Storage/</code> stay where they are.</p></div></details>
+  </section>
+
   <section class="card step" id="step-editor" aria-labelledby="h-editor">
-    <div class="step-h"><span class="n">4</span><h2 id="h-editor">Connect the s&amp;box editor</h2></div>
-    <p>Install the official <a href="https://sbox.game/sboxcool/network-storage" target="_blank" rel="noopener">Network Storage library</a> (version 1.0.309133 or newer; older versions do not start on s&amp;box editor 26.10). Open <strong>Editor &gt; Network Storage &gt; Setup</strong>, enter the project ID, public key, secret key and your HTTPS address as the Base URL, then push your collections, endpoints and workflows with <strong>Editor &gt; Network Storage &gt; Sync Tool</strong>. A successful sync confirms the editor can reach your server.</p>
+    <div class="step-h"><span class="n">5</span><h2 id="h-editor">Connect the s&amp;box editor</h2></div>
+    <p>Open <strong>Editor &gt; Network Storage &gt; Setup</strong>, enter the project ID, public key, secret key and your HTTPS address as the Base URL, then push your collections, endpoints and workflows with <strong>Editor &gt; Network Storage &gt; Sync Tool</strong>. A successful sync confirms the editor can reach your server.</p>
     <p>Game code uses only the public key:</p>
     <div class="code" data-copy-label="Game configuration"><pre><code class="language-csharp">NetworkStorage.Configure(
     &quot;YOUR_PROJECT_ID&quot;,
@@ -159,7 +170,7 @@
 <footer class="foot"><div class="wrap">
   <div><a class="brand" href="/"><img src="/images/icon.svg?v=680b944973" alt="" width="28" height="28">Network Storage <small>for s&amp;box</small></a>
   <p>Open-source (AGPL-3.0) and pre-1.0. Keep backups and read the release notes before updating. sboxns.com is run by sboxcool.</p></div>
-  <nav aria-labelledby="f-product"><h2 id="f-product">Product</h2><a href="https://demo.sboxns.com" target="_blank" rel="noopener">Live demo</a><a href="/install/">Install</a><a href="https://github.com/sbox-cool/sbox-network-storage-server/releases" target="_blank" rel="noopener">Releases</a><a href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener">Source on GitHub</a></nav>
+  <nav aria-labelledby="f-product"><h2 id="f-product">Product</h2><a href="/install/">Install</a><a href="https://github.com/sbox-cool/sbox-network-storage-server/releases" target="_blank" rel="noopener">Releases</a><a href="https://github.com/sbox-cool/sbox-network-storage-server" target="_blank" rel="noopener">Source on GitHub</a></nav>
   <nav aria-labelledby="f-guides"><h2 id="f-guides">Guides</h2><a href="/docs/">Documentation</a><a href="/docs/server/self-hosting/">Self-hosting</a><a href="/docs/server/hosting-models/">Hosting models</a><a href="/docs/server/mcp/">Coding agents (MCP)</a></nav>
   <nav aria-labelledby="f-trust"><h2 id="f-trust">Trust</h2><a href="/install/#boundaries">Data boundaries</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="https://sboxcool.com/network-storage/hosted-names/acceptable-use" target="_blank" rel="noopener">Acceptable use</a><a href="https://sboxcool.com/support" target="_blank" rel="noopener">Support</a></nav>
 </div></footer>
