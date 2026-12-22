@@ -18,7 +18,11 @@ const HASH_LEN = 10;
 const VERSIONED_EXTS = new Set(['.css', '.js', '.json', '.svg', '.png', '.ico', '.webp']);
 const ORIGIN = 'https://sboxns.com';
 
-const hashOf = (file) => createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, HASH_LEN);
+const hashes = new Map();
+const hashOf = (file) => {
+  if (!hashes.has(file)) hashes.set(file, createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, HASH_LEN));
+  return hashes.get(file);
+};
 
 // A reference is versioned when its path (before ? and #) is a versioned asset on disk.
 // Any existing query is replaced; fragments (including JS-built ones) are preserved.
