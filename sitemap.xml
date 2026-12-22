@@ -52,6 +52,14 @@
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/library/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/library/getting-started/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/library/overview/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/library/runtime-api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/library/source-authoring/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-410496f/library/sync-tool/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-470a694/library/api/</loc></url>
@@ -81,10 +89,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/library/api/</loc></url>
-  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/library/getting-started/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/library/overview/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/library/runtime-api/</loc></url>
-  <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/library/source-authoring/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9678082/library/sync-tool/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9b6ec5d/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.1.0/source-9b6ec5d/api/</loc></url>
@@ -126,6 +132,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.2.0/source-085ca29/server/self-hosting/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.2.0/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.2.0/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.2.0/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.2.0/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.2.0/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.2.0/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.2.0/source-5369108/</loc></url>
@@ -158,6 +166,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.3.0/source-085ca29/start/connect-a-game/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.3.0/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.3.0/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.3.0/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.3.0/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.3.0/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.3.0/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.3.0/source-5369108/</loc></url>
@@ -190,6 +200,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.4.0/source-085ca29/server/self-hosting/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.4.0/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.4.0/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.4.0/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.4.0/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.4.0/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.4.0/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.4.0/source-5369108/</loc></url>
@@ -229,6 +241,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.0/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.0/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.0/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.0/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.0/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.0/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.0/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.0/source-5369108/</loc></url>
@@ -265,6 +279,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.1/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.1/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.1/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.1/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.1/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.1/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.1/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.1/source-5369108/</loc></url>
@@ -302,6 +318,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.10/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.10/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.10/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.10/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.10/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.10/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.10/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.10/source-5369108/</loc></url>
@@ -337,6 +355,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.11/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.11/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.11/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.11/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.11/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.11/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.11/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.11/source-5369108/</loc></url>
@@ -372,6 +392,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.12/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.12/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.12/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.12/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.12/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.12/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.12/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.12/source-5369108/</loc></url>
@@ -407,6 +429,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.13/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.13/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.13/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.13/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.13/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.13/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.13/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.13/source-5369108/</loc></url>
@@ -433,6 +457,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.13/source-fc58d4e/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.14/source-085ca29/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.14/source-085ca29/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.14/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.14/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.14/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.14/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.14/source-5369108/</loc></url>
@@ -466,6 +492,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.2/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.2/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.2/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.2/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.2/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.2/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.2/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.2/source-5369108/</loc></url>
@@ -499,6 +527,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.3/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.3/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.3/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.3/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.3/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.3/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.3/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.3/source-5369108/</loc></url>
@@ -532,6 +562,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.4/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.4/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.4/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.4/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.4/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.4/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.4/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.4/source-5369108/</loc></url>
@@ -573,6 +605,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.5/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.5/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.5/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.5/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.5/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.5/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.5/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.5/source-5369108/</loc></url>
@@ -612,6 +646,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.6/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.6/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.6/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.6/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.6/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.6/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.6/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.6/source-5369108/</loc></url>
@@ -647,6 +683,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.7/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.7/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.7/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.7/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.7/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.7/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.7/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.7/source-5369108/</loc></url>
@@ -684,6 +722,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.8/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.8/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.8/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.8/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.8/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.8/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.8/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.8/source-5369108/</loc></url>
@@ -719,6 +759,8 @@
   <url><loc>https://sboxns.com/docs/versions/0.5.9/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.9/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.9/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.9/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/0.5.9/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.9/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.9/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/0.5.9/source-5369108/</loc></url>
@@ -754,6 +796,8 @@
   <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-085ca29/start/game-client/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-13f51a8/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-13f51a8/api/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-410496f/</loc></url>
+  <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-410496f/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-470a694/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-470a694/api/</loc></url>
   <url><loc>https://sboxns.com/docs/versions/next-8e7623d/source-5369108/</loc></url>
