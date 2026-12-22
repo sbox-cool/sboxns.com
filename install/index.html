@@ -94,6 +94,21 @@
   <h1>Install Network Storage</h1>
   <p class="lead">Linux, macOS or Windows, about two minutes. You end with a running server, a project, API keys and an HTTPS address.</p>
 
+  <section class="card step" id="download" aria-labelledby="h-download">
+    <h2 id="h-download">Download</h2>
+    <p>You need both: the server stores your game's data, and the library connects your game to it.</p>
+    <div class="actions">
+      <a class="btn primary" href="/download/network-storage-server.cmd" download><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-server"></use></svg>Server for Windows</a>
+      <a class="btn primary" href="https://github.com/sbox-cool/sbox-network-storage/releases/latest/download/network-storage.zip"><svg class="i" aria-hidden="true"><use href="/images/icons.svg?v=d0eeac5061#i-cube"></use></svg>s&amp;box library (.zip)</a>
+    </div>
+    <ol class="plain-steps">
+      <li><strong>Server:</strong> open the downloaded file and type your game's name. It installs the server, gives it a free <code>https://</code> address and starts it. Open the same file again whenever you want to start the server.</li>
+      <li><strong>Keys:</strong> copy the project ID and both keys it shows. The secret key is shown only once.</li>
+      <li><strong>Library:</strong> extract the zip into your game's project folder, next to the <code>.sbproj</code> file, and restart the s&amp;box editor. Then enter your keys in <a href="#step-editor">Setup</a>.</li>
+    </ol>
+    <p>Windows may warn that the file is from an unknown publisher, because it is not code-signed. It is a <a href="https://github.com/sbox-cool/sboxns.com/blob/main/download/network-storage-server.cmd" target="_blank" rel="noopener">short script you can read</a> that runs the same installer as the Windows command below.</p>
+  </section>
+
   <section class="card step" id="step-install" aria-labelledby="h-install">
     <div class="step-h"><span class="n">1</span><h2 id="h-install">Install the server</h2></div>
     <div class="seg tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tab-guide-public-ip" aria-controls="panel-guide-public-ip" aria-selected="true">Public IP</button><button type="button" role="tab" id="tab-guide-tunnel" aria-controls="panel-guide-tunnel" aria-selected="false">No open ports</button><button type="button" role="tab" id="tab-guide-windows" aria-controls="panel-guide-windows" aria-selected="false">Windows</button><button type="button" role="tab" id="tab-guide-domain" aria-controls="panel-guide-domain" aria-selected="false">Own domain</button></div><div class="tabpanel" role="tabpanel" id="panel-guide-public-ip" aria-labelledby="tab-guide-public-ip"><h3 class="sr-only">Public IP</h3><div class="code" data-copy-label="Install command, Public IP"><pre><code class="language-sh">curl -fsSL https://github.com/sbox-cool/sbox-network-storage-server/releases/latest/download/install.sh \
@@ -124,7 +139,7 @@
     <div class="step-h"><span class="n">4</span><h2 id="h-library">Add the library to your game</h2></div>
     <p>s&amp;box 26.12 removed Library Manager and no longer loads a project's <code>Libraries/</code> folder. Network Storage is now part of your project's own source.</p>
     <ol class="plain-steps">
-      <li>Download <code>network-storage-&lt;version&gt;.zip</code> from the <a href="https://github.com/sbox-cool/sbox-network-storage/releases/latest" target="_blank" rel="noopener">latest library release</a>.</li>
+      <li>Download <a href="https://github.com/sbox-cool/sbox-network-storage/releases/latest/download/network-storage.zip"><code>network-storage.zip</code></a>.</li>
       <li>Extract it into your project folder, next to the <code>.sbproj</code>. It adds <code>Code/NetworkStorage/</code> and <code>Editor/NetworkStorage/</code>.</li>
       <li>Restart the s&amp;box editor.</li>
     </ol>
