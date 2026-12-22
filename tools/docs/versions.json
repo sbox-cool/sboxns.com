@@ -268,6 +268,17 @@
         "revision": null,
         "evidence": null
       }
+    },
+    {
+      "id": "source-9678082",
+      "label": "main source (9678082)",
+      "ref": "96780827b2f2ae967fd1337dd6ac8e6a1950eba1",
+      "commit": "96780827b2f2ae967fd1337dd6ac8e6a1950eba1",
+      "publication": {
+        "status": "unverified",
+        "revision": null,
+        "evidence": null
+      }
     }
   ]
 }
