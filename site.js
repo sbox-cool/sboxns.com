@@ -506,44 +506,8 @@
     });
   }
 
-  // External links: badge with an icon and confirm before leaving sboxns.com.
-  // Same-host absolute URLs are untouched; without this script links behave normally.
+  // External links get a small icon. Same-host absolute URLs are untouched.
   function setupExternalLinks() {
-    var dialog = document.createElement("dialog");
-    dialog.className = "ck-dialog";
-    dialog.setAttribute("aria-labelledby", "ext-title");
-    dialog.innerHTML =
-      '<div class="ck-body">' +
-        '<h2 id="ext-title" tabindex="-1">You are leaving sboxns.com</h2>' +
-        '<p>This link opens <code class="ext-host"></code> in a new tab. Continue?</p>' +
-        '<div class="ck-actions">' +
-          '<button type="button" class="btn primary" data-ext="go">Continue</button>' +
-          '<button type="button" class="btn" data-ext="back">Go back</button>' +
-        '</div>' +
-      '</div>';
-    var host = dialog.querySelector(".ext-host");
-    var pending = null;
-    function close(returnFocus) {
-      if (dialog.close) dialog.close();
-      else dialog.removeAttribute("open");
-      if (returnFocus && pending && pending.source) pending.source.focus({ preventScroll: true });
-      pending = null;
-    }
-    dialog.addEventListener("click", function (event) {
-      if (event.target.closest('[data-ext="back"]')) { close(true); return; }
-      if (event.target.closest('[data-ext="go"]') && pending) {
-        var url = pending.url;
-        close(false);
-        // noopener intentionally returns null even when the new tab opens.
-        // Do not interpret that as a blocked popup and navigate this tab too.
-        window.open(url, "_blank", "noopener");
-      }
-    });
-    dialog.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") { event.preventDefault(); close(true); }
-    });
-    document.body.appendChild(dialog);
-
     function externalHref(anchor) {
       var href = anchor.getAttribute("href");
       if (!href || anchor.hasAttribute("data-no-ext")) return null;
@@ -564,15 +528,6 @@
       use.setAttribute("href", "/images/icons.svg?v=d0eeac5061#i-ext");
       badge.appendChild(use);
       anchor.appendChild(badge);
-      anchor.addEventListener("click", function (event) {
-        // New-tab links pause for confirmation; same-tab externals (rare) do too.
-        event.preventDefault();
-        pending = { url: anchor.href, source: anchor };
-        host.textContent = new URL(anchor.href).hostname;
-        if (dialog.showModal) dialog.showModal();
-        else dialog.setAttribute("open", "");
-        dialog.querySelector("h2").focus({ preventScroll: true });
-      });
     });
   }
 

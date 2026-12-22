@@ -340,11 +340,11 @@ function layout({ slug, title, description, body, crumbs, source }) {
   <span class="spacer"></span>
   <div class="nav-actions">
     <button type="button" class="icon-btn theme-toggle" aria-label="Switch between dark and light theme" title="Theme"><span class="moon"><svg class="i" aria-hidden="true"><use href="/images/icons.svg#i-moon"></use></svg></span><span class="sun"><svg class="i" aria-hidden="true"><use href="/images/icons.svg#i-sun"></use></svg></span></button>
-    <a class="btn sm" href="https://demo.sboxns.com"><svg class="i" aria-hidden="true"><use href="/images/icons.svg#i-play"></use></svg>Live demo</a>
+    <a class="btn sm primary" href="/install/">Get started</a>
     <button type="button" class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span class="bars"><svg class="i" aria-hidden="true"><use href="/images/icons.svg#i-menu"></use></svg></span><span class="x"><svg class="i" aria-hidden="true"><use href="/images/icons.svg#i-x"></use></svg></span></button>
   </div>
 </div></header>
-<nav class="mobile-menu" id="mobile-menu" aria-label="Main" hidden>${MAIN_LINKS(true, false)}<a href="https://demo.sboxns.com">Live demo</a></nav>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Main" hidden>${MAIN_LINKS(true, false)}</nav>
 <main id="main" class="wrap doc docs">
 ${navHtml(slug)}
 <div class="docs-body">
@@ -360,7 +360,7 @@ ${body}
 <footer class="foot"><div class="wrap">
   <div><a class="brand" href="/"><img src="/images/icon.svg" alt="" width="28" height="28">Network Storage <small>for s&amp;box</small></a>
   <p>Open-source (AGPL-3.0) and pre-1.0. These docs are generated from the server and library repositories.</p></div>
-  <nav aria-labelledby="f-product"><h2 id="f-product">Product</h2><a href="https://demo.sboxns.com">Live demo</a><a href="/install/">Install</a><a href="https://github.com/sbox-cool/sbox-network-storage-server/releases">Releases</a><a href="https://github.com/sbox-cool/sbox-network-storage-server">Source on GitHub</a></nav>
+  <nav aria-labelledby="f-product"><h2 id="f-product">Product</h2><a href="/install/">Install</a><a href="https://github.com/sbox-cool/sbox-network-storage-server/releases">Releases</a><a href="https://github.com/sbox-cool/sbox-network-storage-server">Source on GitHub</a></nav>
   <nav aria-labelledby="f-docs"><h2 id="f-docs">Docs</h2>${FOOT_DOCS}</nav>
   <nav aria-labelledby="f-trust"><h2 id="f-trust">Trust</h2><a href="/install/#boundaries">Data boundaries</a><a href="/privacy/">Privacy</a><a href="https://sboxcool.com/network-storage/hosted-names/acceptable-use">Acceptable use</a><a href="https://sboxcool.com/support">Support</a></nav>
 </div></footer>
